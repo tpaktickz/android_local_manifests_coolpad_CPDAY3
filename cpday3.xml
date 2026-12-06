@@ -6,7 +6,7 @@
            remote="tpaktickz" revision="lineage-24" />
   <project name="android_vendor_coolpad_CPDAY3" path="vendor/coolpad/CPDAY3"
            remote="tpaktickz" revision="main" />
-  <project name="CPDAY3-MT6768-kernel-source" path="kernel/coolpad/CPDAY3"
+  <project name="android_kernel_coolpad_CPDAY3" path="kernel/coolpad/CPDAY3"
            remote="tpaktickz" revision="master" />
   <project name="android_patches_coolpad_CPDAY3" path="patches/coolpad/CPDAY3"
            remote="tpaktickz" revision="main" />
