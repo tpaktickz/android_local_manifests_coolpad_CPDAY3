@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="tpaktickz" fetch="https://github.com/tpaktickz" />
+
+  <project name="android_device_coolpad_CPDAY3" path="device/coolpad/CPDAY3"
+           remote="tpaktickz" revision="lineage-24" />
+  <project name="android_vendor_coolpad_CPDAY3" path="vendor/coolpad/CPDAY3"
+           remote="tpaktickz" revision="main" />
+  <project name="CPDAY3-MT6768-kernel-source" path="kernel/coolpad/CPDAY3"
+           remote="tpaktickz" revision="master" />
+  <project name="android_patches_coolpad_CPDAY3" path="patches/coolpad/CPDAY3"
+           remote="tpaktickz" revision="main" />
+</manifest>
