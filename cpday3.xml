@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  CPDAY3 local manifest for LineageOS 24.
+  copy to .repo/local_manifests/cpday3.xml in the LineageOS checkout.
+
+  github.com over plain https: is not reachable from some networks; ssh on
+  port 443 is.  Swap the fetch URL for https://github.com/tpaktickz if you
+  have direct access, or for https://gh-proxy.com/https://github.com/tpaktickz
+  behind the proxy.
+-->
 <manifest>
-  <remote name="tpaktickz" fetch="https://github.com/tpaktickz" />
+  <remote name="tpaktickz" fetch="ssh://git@ssh.github.com:443/tpaktickz" />
 
   <project name="android_device_coolpad_CPDAY3" path="device/coolpad/CPDAY3"
            remote="tpaktickz" revision="lineage-24" />
@@ -9,5 +18,7 @@
   <project name="android_kernel_coolpad_CPDAY3" path="kernel/coolpad/CPDAY3"
            remote="tpaktickz" revision="master" />
   <project name="android_patches_coolpad_CPDAY3" path="patches/coolpad/CPDAY3"
+           remote="tpaktickz" revision="main" />
+  <project name="android_build_coolpad_CPDAY3" path="build/coolpad/CPDAY3"
            remote="tpaktickz" revision="main" />
 </manifest>
