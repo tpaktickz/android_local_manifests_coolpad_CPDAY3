@@ -12,7 +12,7 @@
   <remote name="tpaktickz" fetch="ssh://git@ssh.github.com:443/tpaktickz" />
 
   <project name="android_device_coolpad_CPDAY3" path="device/coolpad/CPDAY3"
-           remote="tpaktickz" revision="lineage-24" />
+           remote="tpaktickz" revision="master" />
   <project name="android_vendor_coolpad_CPDAY3" path="vendor/coolpad/CPDAY3"
            remote="tpaktickz" revision="main" />
   <project name="android_kernel_coolpad_CPDAY3" path="kernel/coolpad/CPDAY3"
