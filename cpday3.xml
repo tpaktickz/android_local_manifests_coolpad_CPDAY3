@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  CPDAY3 local manifest for LineageOS 24.
+  CPDAY3 local manifest for LineageOS 18.1.
   copy to .repo/local_manifests/cpday3.xml in the LineageOS checkout.
 
   github.com over plain https: is not reachable from some networks; ssh on
